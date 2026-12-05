@@ -23,6 +23,11 @@
     </url>
 
     <url>
+        <loc>https://mofokengwebsolutions.fusimofokeng65.workers.dev/pricing.html</loc>
+        <priority>0.8</priority>
+    </url>
+
+    <url>
         <loc>https://mofokengwebsolutions.fusimofokeng65.workers.dev/contact.html</loc>
         <priority>0.8</priority>
     </url>
